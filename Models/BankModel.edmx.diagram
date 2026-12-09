@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="fd286b8d1e074c7d88144fede0f867d8" Name="Diagram1">
+        <EntityTypeShape EntityType="BankDBModel.Account" Width="1.5" PointX="3" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Branch" Width="1.5" PointX="7.75" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Card" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Client" Width="1.5" PointX="0.75" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Contract" Width="1.5" PointX="3" PointY="8.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Employee" Width="1.5" PointX="10" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Product" Width="1.5" PointX="0.75" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Role" Width="1.5" PointX="7.75" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Transaction" Width="1.5" PointX="5.25" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Users" Width="1.5" PointX="10" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BankDBModel.Verification" Width="1.5" PointX="3" PointY="13.25" IsExpanded="true" />
+        <AssociationConnector Association="BankDBModel.FK__Account__ClientI__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="BankDBModel.FK__Card__AccountId__45F365D3" ManuallyRouted="false" />
+        <AssociationConnector Association="BankDBModel.FK__Transacti__Accou__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="BankDBModel.FK__Employee__Branch__3E52440B" ManuallyRouted="false" />
+        <AssociationConnector Association="BankDBModel.FK__Contract__Client__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="BankDBModel.FK__Verificat__Clien__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="BankDBModel.FK__Contract__Produc__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="BankDBModel.FK__Users__RoleID__398D8EEE" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,24 @@
+﻿<Page x:Class="BankApp.Views.ProductsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Продукты">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="📦 Продукты банка" FontSize="22" FontWeight="Bold" Foreground="#111827" Margin="0,10,22,15"/>
+        <Border Background="White" CornerRadius="10" Padding="15" Margin="0,44,0,0" Grid.RowSpan="2">
+            <DataGrid x:Name="DgProducts" AutoGenerateColumns="False" IsReadOnly="True" 
+                      GridLinesVisibility="Horizontal" RowHeight="35" HeadersVisibility="Column"
+                      AlternatingRowBackground="#F9FAFB">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60"/>
+                    <DataGridTextColumn Header="Название" Binding="{Binding Name}" Width="*"/>
+                    <DataGridTextColumn Header="Тип" Binding="{Binding Type}" Width="120"/>
+                    <DataGridTextColumn Header="Ставка" Binding="{Binding Rate}" Width="100"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </Grid>
+</Page>

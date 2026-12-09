@@ -1,0 +1,26 @@
+﻿<Page x:Class="BankApp.Views.CardsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Карты">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="💳 Карты" FontSize="22" FontWeight="Bold" Foreground="#111827" Margin="0,0,0,15"/>
+        <Border Grid.Row="1" Background="White" CornerRadius="10" Padding="15">
+            <DataGrid x:Name="DgCards" AutoGenerateColumns="False" IsReadOnly="True" 
+                      GridLinesVisibility="Horizontal" RowHeight="35" HeadersVisibility="Column"
+                      AlternatingRowBackground="#F9FAFB">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60"/>
+                    <DataGridTextColumn Header="Последние 4 цифры" Binding="{Binding Pan_last}" Width="150"/>
+                    <DataGridTextColumn Header="Срок" Binding="{Binding expiration}" Width="120"/>
+                    <DataGridTextColumn Header="Дневной лимит" Binding="{Binding Daily_limit, StringFormat={}{0:N2}}" Width="120"/>
+                    <DataGridTextColumn Header="Статус" Binding="{Binding Status}" Width="100"/>
+                    <DataGridTextColumn Header="ID счета" Binding="{Binding AccountId}" Width="100"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </Grid>
+</Page>

@@ -1,0 +1,24 @@
+﻿<Page x:Class="BankApp.Views.EmployeesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Сотрудники">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="👨‍💼 Сотрудники" FontSize="22" FontWeight="Bold" Foreground="#111827" Margin="0,0,0,15"/>
+        <Border Grid.Row="1" Background="White" CornerRadius="10" Padding="15">
+            <DataGrid x:Name="DgEmployees" AutoGenerateColumns="False" IsReadOnly="True" 
+                      GridLinesVisibility="Horizontal" RowHeight="35" HeadersVisibility="Column"
+                      AlternatingRowBackground="#F9FAFB">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60"/>
+                    <DataGridTextColumn Header="ФИО" Binding="{Binding Name}" Width="*"/>
+                    <DataGridTextColumn Header="Должность" Binding="{Binding Role}" Width="150"/>
+                    <DataGridTextColumn Header="ID отделения" Binding="{Binding BranchId}" Width="120"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </Grid>
+</Page>
